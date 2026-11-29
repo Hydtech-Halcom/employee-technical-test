@@ -1,0 +1,16 @@
+Project: CIT-30
+SOW: CIT-30-001
+
+Pada tanggal 28 November teknisi melakukan
+instalasi perangkat access point sebanyak
+5 unit. Dari 5 unit tersebut, 4 unit berhasil
+dikonfigurasi dan dapat terhubung ke jaringan.
+
+Satu perangkat masih mengalami masalah
+koneksi karena konfigurasi VLAN belum sesuai.
+
+Pengujian koneksi akhir belum dilakukan
+karena menunggu akses dari tim network.
+
+Dokumentasi instalasi untuk 4 perangkat
+yang berhasil sudah selesai dibuat.
