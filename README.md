@@ -23,6 +23,35 @@ Contoh laporan ada di [`sample/report.txt`](sample/report.txt).
 
 ---
 
+## Requirement
+
+**Software**
+
+| Kebutuhan | Versi minimum | Catatan |
+| --- | --- | --- |
+| Python | 3.10 | 3.11 / 3.12 juga boleh |
+| Node.js | 20 (LTS) | termasuk `npm` 10+ |
+| Git | sembarang | opsional, untuk versioning |
+| Editor | - | VS Code / Cursor / dll, bebas |
+| OS | Windows 10 / macOS 12 / Ubuntu 20.04 | apa pun yang bisa jalan Python + Node |
+
+Tidak perlu Docker, database, atau cloud account.
+
+**Akses & kredensial**
+
+- `LLM_API_KEY` untuk testing: disediakan interviewer lewat environment (limit penggunaan terbatas).
+- `LLM_BASE_URL` dan `LLM_MODEL` mengikuti provider yang dipakai; lihat `.env.example`.
+- Koneksi internet: hanya untuk memanggil endpoint LLM. Dependency sudah bisa di-install dari `requirements.txt` dan `package.json`.
+
+**Pengetahuan yang diasumsikan**
+
+- Python: async/await atau `httpx`/`requests`, class dasar.
+- HTTP: method, header, status code, JSON.
+- React dasar: component, state, fetch.
+- Git dasar (opsional, tidak dinilai).
+
+---
+
 ## Yang sudah disediakan
 
 | Disediakan                             | Tidak disediakan           |
